@@ -1,6 +1,8 @@
 # Caio Santana
 **Especialista em IA Agêntica & GenAI · Governança de IA em Serviços Financeiros** · São Paulo
 
+Especialista em controladoria, custos e inteligência de dados, com mais de uma década de experiência em Itaú, Ford, Sanofi, Oxiteno, Mosaic e General Motors. Aplica tecnologia e metodologia financeira comprovada para que você tenha previsibilidade de caixa e saiba exatamente onde sua empresa ganha ou perde dinheiro.
+
 Construo agentes de IA que bancos podem auditar: métrica determinística primeiro, LLM depois.
 Mais de 10 anos de Finanças e Controladoria antes de migrar para IA (hoje no PagBank).
 
