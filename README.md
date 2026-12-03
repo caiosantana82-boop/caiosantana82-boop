@@ -2,7 +2,7 @@
 **Especialista em IA Agêntica & GenAI · Governança de IA em Serviços Financeiros** · São Paulo
 
 Construo agentes de IA que bancos podem auditar: métrica determinística primeiro, LLM depois.
-Mais de 15 anos de Finanças e Controladoria antes de migrar para IA (hoje no PagBank).
+Mais de 10 anos de Finanças e Controladoria antes de migrar para IA (hoje no PagBank).
 
 **Stack:** Python · SQL · Claude API · MCP · RAG · Copilot Studio · Azure Functions · n8n · Jira API · AWS
 
